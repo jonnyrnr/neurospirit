@@ -5,6 +5,7 @@ echo "🧠 NEUROSPIRIT CYBERDECK BOOTSTRAP"
 
 pkg update -y && pkg upgrade -y
 
+pkg install -y x11-repo   # termux-x11-nightly is in the X11 repo
 pkg install -y git curl wget proot-distro termux-x11-nightly pulseaudio
 
 echo "🐧 Installing Alpine Linux container..."
